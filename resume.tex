@@ -1,0 +1,196 @@
+%-------------------------
+% Resume in Latex
+% Author : Ryan Eng
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks,bookmarks=false]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins - more relaxed for readability
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.0in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-3pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{#2} \\
+      \textit{\small#3} & \textit{\small#4} \\
+    \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{#2} \\
+    \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[noitemsep, nolistsep, leftmargin=0.15in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Ryan Y. Eng} \\ \vspace{1pt}
+    \small Orlando, FL, 32832 $|$ +1-561-510-4991 $|$ \href{mailto:ryan.eng@ucf.edu}{\underline{ryan.eng@ucf.edu}} $|$ 
+    \href{https://linkedin.com/in/ryan-eng2020}{\underline{linkedin.com/in/ryan-eng2020}} $|$
+    \href{https://github.com/ryanengphoto}{\underline{github.com/ryanengphoto}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Central Florida}{Orlando, FL}
+      {Bachelor of Science in Computer Engineering}{Expected May 2027}
+      \resumeItemListStart
+        \resumeItem{\textbf{GPA: 3.98}, Accelerated BS-MS Program, Burnett Honors College, National Merit Finalist}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {GPU Design Engineer Intern}{May 2026 -- Aug. 2026}
+      {AMD}{Orlando, FL}
+      \resumeItemListStart
+        \resumeItem{Upcoming internship in GPU hardware design and architecture}
+        \resumeItem{Upcoming internship in GPU hardware design and architecture}
+        \resumeItem{Upcoming internship in GPU hardware design and architecture}
+        \resumeItem{Upcoming internship in GPU hardware design and architecture}
+        \resumeItem{Upcoming internship in GPU hardware design and architecture}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {AMD-UCF Undergraduate Research Fellow}{Dec. 2025 -- Present}
+      {UCF Department of Electrical and Computer Engineering}{Orlando, FL}
+      \resumeItemListStart
+        \resumeItem{Developed a LangGraph-driven agentic RTL generation pipeline with iterative repair loops using EDA tool feedback}
+        \resumeItem{Benchmarked local Qwen3 8B on NVLabs CVDP hardware tasks to evaluate agentic vs. one-shot generation efficiency}
+        \resumeItem{Architected a RV32I RISC-V core using a closed-loop design flow with AI-assisted tools for rapid prototyping while manually validating timing closure and functional correctness in SystemVerilog}
+        \resumeItem{Designed a 6-stage pipelined microarchitecture with early branch resolution in the ID stage to reduce control hazards, and extended the ALU with RISC-V Zbb bit-manipulation instructions}
+        \resumeItem{Achieved timing closure at 80MHz on an Artix 7 FPGA (Vivado) and 100 MHz on Skywater130nm ASIC (LibreLane)}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {ASIC Design and Verification Intern}{Sep. 2024 -- Dec. 2025}
+      {College Work Experience Program at Lockheed Martin Missiles and Fire Control}{Orlando, FL}
+      \resumeItemListStart
+        \resumeItem{Verified mixed-signal SystemVerilog ASIC designs using SystemVerilog testbenches and Synopsys tools (VCS, Verdi)}
+        \resumeItem{Developed Python CLI tools leveraging the GitLab API to parallelize artifact downloads (5X speedup) and automate bulk submodule updates across nested repositories}
+        \resumeItem{Created hierarchical block and timing diagrams for 3 ASIC modules (Libreoffice Draw, LaTeX, and tikztimingtable)}
+        \resumeItem{Modernized modules using legacy build systems by debugging Makefiles and 20+ job stages to improve CI coverage}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Engineering Intern (NREIP)}{May 2024 -- Aug. 2024}
+      {Fleet Readiness Center Southeast, Naval Air Systems Command (NAVAIR)}{Jacksonville, FL}
+      \resumeItemListStart
+        \resumeItem{Built a Python-based automated self-test system for a 32-channel Pickering Systems thermocouple simulator}
+        \resumeItem{Developed a driver for the PXI Pickering Thermocouple Simulator with capabilities for multiple thermocouple types}
+        \resumeItem{Architected a scalable, object-oriented framework for an aircraft engine simulator leveraging Python concurrency and parallelism libraries to optimize execution efficiency}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Technical Leadership and Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+        {\textbf{UART-Driven FPGA Arithmetic Logic Unit}}{Oct. 2025 -- Nov. 2025}
+        \resumeItemListStart
+          \resumeItem{Developed a Python CLI and custom RTL UART receiver with 16x oversampling to process 32-bit instructions}
+          \resumeItem{Designed a 32-bit ALU core supporting standard RISC-V operations with 14-bit operands and 4-bit opcodes}
+          \resumeItem{Verified logic via SystemVerilog testbenches and resolved RX metastability using ILA probes and synchronizer flip-flops}
+        \resumeItemListEnd
+      \resumeSubheading
+          {Electronics Director $|$ Launch and Test Infrastructure Backend Lead}{Sep. 2023 -- June 2025}
+          {Knights Experimental Rocketry}{Orlando, FL}
+          \resumeItemListStart
+            \resumeItem{Led all electronics efforts for a 100+ member student rocketry org, overseeing avionics, recovery, and ground systems}
+            \resumeItem{Designed custom RTL for Zynq-7000 in Verilog to interface a 24-bit 128 kSPS AD7771 ADC via AXI4-Stream and SPI}
+            \resumeItem{Developed a custom SPI driver for the AD7771 using the STM32CubeIDE and the STM32 HAL library}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Hardware}{: SystemVerilog, Verilog, ASIC Design, FPGA Design, Microarchitecture, Timing Analysis, Verification} \\
+     \textbf{Software}{: Python, C, Bash, GNU Make, TCL, YAML} \\
+     \textbf{Tools}{: Synopsys (VCS, Verdi, FC), Vivado, OpenROAD, LibreLane, Icarus Verilog, Git, Linux, CI/CD, AI Agents}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
